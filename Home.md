@@ -2,14 +2,10 @@ Welcome to the Robot Mission Station wiki!
 
 ![](https://github.com/RoboHubEindhoven/robomis/blob/master/resources/img/robomis_mission_overview.png)
 
-The robomis package, containing the GUI application, was developed in C++ and QT.stands for Robot Mission Station. This application provides a clean GUI, which can be use to set robot mission configurations and monitor robot mission status. robomis was developed with C++ and QT.
-To know more about this package, you can visit the robomis [wiki](https://github.com/RoboHubEindhoven/robomis/wiki).
-
-This wiki provides more information about robomis package.
+The robomis package, containing the GUI application, was developed in C++ and QT using the ROS Qt Creator Plug-in from ROS-Industrial. robomis stands for Robot Mission Station. This application can be use to perform the following operations;
+* Set robot mission configurations like waypoints, service are properties etc...
+* Monitor robot mission status like current task properties etc... 
 
 If you want to know how to get the package running, visit the [README](https://github.com/RoboHubEindhoven/robomis/blob/master/README.md).
 
-The following topics are covered in this wiki:
-
-* Software Description
-* User Manual
+To get more detail information about the package, click one of the links on left side bar
