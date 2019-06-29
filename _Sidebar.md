@@ -8,5 +8,5 @@
 * [Robot Arm Positions Configuration](https://github.com/RoboHubEindhoven/robomis/wiki/Robot-Arm-Positions-Configuration)
 * [Mission Planner](https://github.com/RoboHubEindhoven/robomis/wiki/Mission-Planner)
 * [Mission Overview](https://github.com/RoboHubEindhoven/robomis/wiki/Mission-Overview)
-* [Saving Configuration files](https://github.com/RoboHubEindhoven/robomis/wiki/Saving-Configuration-files)
+* [Saving and Loading Configuration files](https://github.com/RoboHubEindhoven/robomis/wiki/Saving-and-Loading-Configuration-files)
 * [Loading Configuration Files](https://github.com/RoboHubEindhoven/robomis/wiki/Loading-Configuration-Files) 
