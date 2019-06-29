@@ -9,4 +9,3 @@
 * [Mission Planner](https://github.com/RoboHubEindhoven/robomis/wiki/Mission-Planner)
 * [Mission Overview](https://github.com/RoboHubEindhoven/robomis/wiki/Mission-Overview)
 * [Saving and Loading Configuration files](https://github.com/RoboHubEindhoven/robomis/wiki/Saving-and-Loading-Configuration-files)
-* [Loading Configuration Files](https://github.com/RoboHubEindhoven/robomis/wiki/Loading-Configuration-Files) 
