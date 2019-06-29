@@ -7,8 +7,8 @@ This configuration is use to set the robot arm to a list of desired positions. T
 1. Click on the Robot Arm Poses tab (Skip this part if you are already in this page).
 2. Enter the pose name for example (look at the wallpaper above).
 3. Select mode to register joint positions
- * Manual: to enter joints manually
- * Auto: To receive joint positions via the ROS Joint State topic.
+ - Manual: to enter joints manually
+ - Auto: To receive joint positions via the ROS Joint State topic.
 4. - If manual is selcted inter the joint positions for J1 - J6.
    - If auto is selected, move the robot arm to the desired position, you will notice the application receives the joints automatically.
  NB: In this mode the input field for Joints will be disabled to prevent user interference with poses received from the robot.
